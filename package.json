@@ -1,0 +1,18 @@
+{
+  "name": "telegram-currency-bot",
+  "version": "1.0.0",
+  "description": "Kundalik valyuta kurslarini ko'rsatuvchi Telegram bot",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js",
+    "dev": "nodemon bot.js"
+  },
+  "dependencies": {
+    "axios": "^1.6.0",
+    "dotenv": "^16.3.0",
+    "node-telegram-bot-api": "^0.66.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.0"
+  }
+}
